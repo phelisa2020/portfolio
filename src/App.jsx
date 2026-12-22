@@ -2,17 +2,25 @@ import "./App.css";
 
 const projects = [
   {
+    name: "To-Do List App",
+    desc: "To-do list built with React as a progressive web app (PWA). Add items and tick them off.",
+    tech: ["React", "PWA", "Storybook"],
+    live: "https://to-do-app-pwa.netlify.app",
+    code: "https://github.com/phelisa2020/todo-list",
+  },
+  {
+    name: "Weather App",
+    desc: "Weather dashboard built with React that shows weather data from the Open-Meteo API.",
+    tech: ["React", "JavaScript", "API integration"],
+    live: "https://aquamarine-tanuki-6377ad.netlify.app",
+    code: "https://github.com/phelisa2020/weather-app",
+  },
+  {
     name: "Job Application Tracker",
     desc: "React app to track job applications by company, role, status and date, with status filters and notes.",
     tech: ["React", "Vite", "JavaScript"],
     live: "https://phelisa-job-tracker.netlify.app",
     code: "https://github.com/phelisa2020/job-tracker",
-  },
-  {
-    name: "GlowWell Beauty Clinic Booking System",
-    desc: "Booking system with customer and admin sides: registration, login, services, appointment slots, bookings and reports.",
-    tech: ["PHP", "MySQL", "JavaScript", "CSS"],
-    code: "https://github.com/phelisa2020/glowwell-booking-app",
   },
   {
     name: "Tutoring Booking & Student Management System",
@@ -42,18 +50,18 @@ export default function App() {
 
       <main>
         <section className="hero">
+          <img className="photo" src="/profile.jpg" alt="Phelisa Gqwetha" />
           <h1>Phelisa Gqwetha</h1>
-          <p>Junior software developer based in Cape Town, South Africa.</p>
+          <p>Software developer based in Cape Town, South Africa.</p>
           <a className="btn" href="#projects">View my projects</a>
         </section>
 
         <section id="about">
           <h2>About</h2>
           <p>
-            I am a developer moving from technical support into software development.
-            I have worked on full stack and React front-end projects, hold the AWS Cloud
-            Practitioner certification, and spent several years in technical support
-            across phone, chat and email.
+            I am a software developer with experience in full stack and React front-end
+            development. I hold the AWS Cloud Practitioner certification and spent several
+            years in technical support across phone, chat and email.
           </p>
         </section>
 

@@ -21,3 +21,4 @@ h2 { margin-top:0; }
 .card h3 { margin-top:0; }
 .links { display:flex; gap:16px; margin-top:8px; }
 footer { text-align:center; color:var(--mut); padding:24px; }
+.photo { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; }
